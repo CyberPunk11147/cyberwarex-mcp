@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.CyberPunk11147/cyberwarex-search",
   "title": "Web Search + Page Reader, pay per call (x402)",
-  "description": "Live web search and a page reader (HTML or PDF to markdown) for coding agents. No API key: x402.",
+  "description": "Live web search and a page reader for coding agents. $0.00435 USDC per call on Base, no API key, no account. Get up to 10 ranked results per query (title, url, snippet, source, date). Median response 2.8 s, 95% under 5.7 s, 24/7 uptime. Empty results are not charged. Also read any web page or PDF as clean markdown. 3 free calls a day per IP, then pay per call with x402.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/CyberPunk11147/cyberwarex-mcp",
