@@ -3,7 +3,7 @@
   "name": "io.github.CyberPunk11147/cyberwarex-search",
   "title": "Web Search + Page Reader, pay per call (x402)",
   "description": "Web search + page reader for coding agents. $0.00435 a search, up to 10 results, no API key, x402.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/CyberPunk11147/cyberwarex-mcp",
     "source": "github",
